@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "wiring-1",
+      "description": "Clean and organized electrical wiring in a new construction.",
+      "imageUrl":"/imgs/1.png",
+      "imageHint": "electrical wiring"
+    },
+    {
+      "id": "switchboard-1",
+      "description": "Modern switchboard with new switches and sockets.",
+      "imageUrl": "/imgs/2.png",
+      "imageHint": "switchboard installation"
+    },
+    {
+      "id": "lighting-1",
+      "description": "Installation of stylish ceiling lights.",
+      "imageUrl": "/imgs/3.png",
+      "imageHint": "ceiling lights"
+    },
+    {
+      "id": "fan-1",
+      "description": "Newly installed ceiling fan in a living room.",
+      "imageUrl": "/imgs/4.png",
+      "imageHint": "ceiling fan"
+    },
+    {
+      "id": "panel-1",
+      "description": "A neat and safe electrical panel installation.",
+      "imageUrl": "https://images.unsplash.com/photo-1558054665-fbe00cd7d920?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxlbGVjdHJpY2FsJTIwcGFuZWx8ZW58MHx8fHwxNzY5NzUwOTUzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "electrical panel"
+    },
+    {
+      "id": "completed-room-1",
+      "description": "A well-lit room showcasing completed electrical work.",
+      "imageUrl": "/imgs/5.png",
+      "imageHint": "modern living-room"
+    }
+  ]
+}
